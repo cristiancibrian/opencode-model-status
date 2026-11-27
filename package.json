@@ -1,6 +1,6 @@
 {
   "name": "opencode-model-status",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "OpenCode TUI plugin that shows the live status and 7-day history of an OpenCode Go model in the sidebar, powered by status.opencode.ai.",
   "type": "module",
   "exports": {

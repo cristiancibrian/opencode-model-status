@@ -521,13 +521,13 @@ export default Plugin.define({
                 paddingRight={1}
                 zIndex={1000}
               >
-                <text fg={tema.text.base}>
+                <text fg={tema.text.base} wrapMode="none">
                   <b>{`${etiquetaDia(punto.inicio)}, ${rangoHoras(punto.inicio)} (Tijuana)`}</b>
                 </text>
-                <text fg={colorEstado(contexto, punto.estado)}>{`● ${etiquetaEstado(
+                <text fg={colorEstado(contexto, punto.estado)} wrapMode="none">{`● ${etiquetaEstado(
                   punto.estado,
                 )}`}</text>
-                <text fg={tema.text.muted}>{detallePunto(punto)}</text>
+                <text fg={tema.text.muted} wrapMode="none">{detallePunto(punto)}</text>
               </box>
             )
           }}

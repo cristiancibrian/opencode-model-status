@@ -32,7 +32,7 @@ opencode plugin add github:cristiancibrian/opencode-model-status
 Para fijar una versión:
 
 ```sh
-opencode plugin add 'github:cristiancibrian/opencode-model-status#v1.0.0'
+opencode plugin add 'github:cristiancibrian/opencode-model-status#v1.0.1'
 ```
 
 El comando agrega el paquete a la configuración global (`~/.config/opencode/opencode.json`) y OpenCode lo instala. Si el bloque no aparece en el sidebar, cierra y vuelve a abrir OpenCode.
